@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# PySpark / Spark
+derby.log
+metastore_db/
+spark-warehouse/
+hadoop/
+
+# Generated data (recreated on each run)
+data/raw/
+data/silver/
+data/gold/
+data/spark_tmp/
+data/hadoop_dummy/
+
+# Run output logs
+run_output*.txt
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
